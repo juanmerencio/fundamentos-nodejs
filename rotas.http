@@ -1,0 +1,32 @@
+# home
+
+
+GET http://localhost:3000
+
+###
+
+# LISTA DE USUÁRIOS
+
+GET http://localhost:3000/users
+
+
+###
+ 
+ #CADASTRO
+
+ POST http://localhost:3000/users
+
+ ###
+
+ PUT http://localhost:3000/users
+
+ ###
+
+ DELETE http://localhost:3000/users
+
+ ###
+ # pedidos
+ 
+ GET http://localhost:3000/users/45/pedidos/3345KB
+
+
